@@ -1,0 +1,23 @@
+{
+  "job_description": "Senior AI Engineer\n\nRequired: Python, LLMs, RAG, AWS\nNice to have: Docker, Kubernetes\n\nBuild scalable AI products.\nDeploy enterprise search systems.",
+  "candidates": [
+    {
+      "name": "Alice",
+      "resume_text": "Senior Engineer with 5 years experience. Built and deployed production RAG pipelines using Python, FAISS and vector search. Led a project deploying LLM-based enterprise search on AWS.",
+      "titles": ["Engineer", "Senior Engineer"],
+      "signals": {"profile_updated_days_ago": 5, "applied_recently": true, "recruiter_activity": false}
+    },
+    {
+      "name": "Bob",
+      "resume_text": "Frontend engineer skilled in React and JavaScript. Some Python scripting experience. No AI or cloud background.",
+      "titles": ["Junior Engineer", "Engineer"],
+      "signals": {"profile_updated_days_ago": 400, "applied_recently": false, "recruiter_activity": false}
+    },
+    {
+      "name": "Carol",
+      "resume_text": "ML researcher with published papers on embeddings and transformers. Strong Python skills, some FAISS and vector search project experience, no direct RAG production experience but built embedding search prototypes.",
+      "titles": ["Intern", "Engineer", "Senior Engineer"],
+      "signals": {"profile_updated_days_ago": 10, "applied_recently": true, "recruiter_activity": true}
+    }
+  ]
+}

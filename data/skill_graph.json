@@ -1,0 +1,54 @@
+{
+  "skills": [
+    "Python", "Java", "Go", "C++", "JavaScript", "TypeScript", "SQL",
+    "LLM", "RAG", "NLP", "Transformers", "BERT", "Tokenization",
+    "Embeddings", "Vector DB", "FAISS", "Pinecone", "Retrieval", "Chunking",
+    "PyTorch", "TensorFlow", "Scikit-learn", "Machine Learning", "Deep Learning",
+    "AWS", "GCP", "Azure", "Docker", "Kubernetes", "Terraform", "CI/CD",
+    "MLOps", "Model Deployment", "Model Serving", "React", "Node.js",
+    "FastAPI", "Django", "Flask", "PostgreSQL", "MongoDB", "Redis",
+    "Kafka", "Spark", "Airflow", "Data Engineering", "ETL",
+    "Microservices", "System Design", "Distributed Systems",
+    "Leadership", "Mentoring", "Research", "Publications", "A/B Testing"
+  ],
+  "graph": {
+    "RAG": ["Vector DB", "Embeddings", "Retrieval", "Chunking", "FAISS", "Pinecone", "LLM"],
+    "LLM": ["RAG", "Transformers", "NLP", "Tokenization", "PyTorch", "Model Serving"],
+    "NLP": ["Transformers", "BERT", "Tokenization", "LLM", "Embeddings"],
+    "Embeddings": ["Vector DB", "RAG", "FAISS", "Retrieval", "NLP"],
+    "Vector DB": ["FAISS", "Pinecone", "Embeddings", "RAG"],
+    "Machine Learning": ["Deep Learning", "PyTorch", "TensorFlow", "Scikit-learn", "Research"],
+    "Deep Learning": ["PyTorch", "TensorFlow", "Machine Learning", "Transformers"],
+    "MLOps": ["Model Deployment", "Model Serving", "Docker", "Kubernetes", "CI/CD"],
+    "Model Deployment": ["MLOps", "Model Serving", "Docker", "Kubernetes", "AWS"],
+    "AWS": ["GCP", "Azure", "Docker", "Kubernetes", "Terraform"],
+    "Docker": ["Kubernetes", "CI/CD", "AWS", "Microservices"],
+    "Kubernetes": ["Docker", "AWS", "GCP", "Azure", "Microservices"],
+    "Data Engineering": ["ETL", "Spark", "Airflow", "Kafka", "SQL"],
+    "System Design": ["Distributed Systems", "Microservices", "System Design"],
+    "Distributed Systems": ["System Design", "Microservices", "Kafka", "Spark"]
+  },
+  "archetype_keywords": {
+    "Builder": ["built", "shipped", "developed", "implemented", "launched", "created", "deployed", "product", "feature", "scaled", "startup"],
+    "Researcher": ["research", "paper", "publication", "novel", "experiment", "hypothesis", "thesis", "arxiv", "published", "study", "benchmark"],
+    "Architect": ["designed", "architecture", "system design", "scalability", "infrastructure", "led design", "technical strategy", "platform", "roadmap"]
+  },
+  "role_archetype_keywords": {
+    "AI Engineer": ["llm", "rag", "machine learning", "ai", "model", "nlp", "genai", "prompt", "embedding"],
+    "Backend Engineer": ["backend", "api", "database", "server", "microservices", "rest"],
+    "MLOps Engineer": ["mlops", "deployment", "pipeline", "kubernetes", "docker", "infrastructure", "ci/cd"],
+    "Data Scientist": ["data science", "statistics", "analytics", "modeling", "experimentation", "a/b test"],
+    "Frontend Engineer": ["frontend", "react", "ui", "ux", "css", "javascript", "ui/ux"]
+  },
+  "hidden_intent_keywords": {
+    "Production Engineering": ["scalable", "production", "deploy", "enterprise", "reliability", "uptime", "microservices"],
+    "LLM Expertise": ["llm", "rag", "prompt", "genai", "nlp", "transformer"],
+    "Cloud Deployment": ["aws", "gcp", "azure", "kubernetes", "docker", "cloud"],
+    "Research": ["research", "novel", "experiment", "publication", "paper"]
+  },
+  "seniority_order": [
+    "Intern", "Junior Engineer", "Engineer", "Senior Engineer",
+    "Staff Engineer", "Principal Engineer", "Engineering Manager",
+    "Director", "VP Engineering"
+  ]
+}
